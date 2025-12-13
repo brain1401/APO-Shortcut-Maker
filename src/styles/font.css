@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('../assets/fonts/NotoSans.ttf') format('truetype');
+}
+
+/* @font-face {
+    font-family: 'Noto Sans';
+    src: url('../assets/fonts/NotoSans-Italic.ttf') format('truetype');
+} */
+
+@theme {
+    --font-sans: 'Noto Sans', sans-serif;
+}
