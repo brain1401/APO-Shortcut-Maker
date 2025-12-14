@@ -13,7 +13,11 @@ export default defineConfig(async () => ({
       target: "react",
       autoCodeSplitting: true,
     }),
-    react(),
+    react({
+      babel: {
+        presets: ["jotai/babel/preset"],
+      },
+    }),
     tailwindcss(),
   ],
 

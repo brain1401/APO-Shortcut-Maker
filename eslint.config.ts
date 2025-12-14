@@ -21,6 +21,7 @@ export default defineConfig([
       "react/react-in-jsx-scope": "off",
       "react/no-unescaped-entities": "warn",
       "@typescript-eslint/no-unused-vars": "warn",
+      "react/no-children-prop": "off",
     },
   },
 ]);
